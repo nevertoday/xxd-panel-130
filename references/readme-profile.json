@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 130｜Hard-edge Faceted Collage: rebuilds the key subject of a photo as a hard-edge geometric collage of clearly bounded rectangles, trapezoids, polygons and folded planes with straight cuts and slight offsets instead of continuous shading, mostly in high-contrast black, white and grey with one or two strong accent colours from the photo, a secondary layer of halftone, dither, riso or photocopy grain, a tiny subject in a large empty field and small crisp editorial text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-130 or asks for hard-edge, faceted, planar geometric abstraction or riso/xerox geometric collage from a photo.",
-  "short_description": "硬边几何切面志：把照片切成黑白灰硬边几何块面，加一两块强调色和复印网点",
+  "short_description": "黑灰网点块·多边形切面·画廊丝网画：把照片切成黑白灰硬边几何块面，加一两块强调色和复印网点",
   "zh-CN": {
-    "name": "硬边几何切面志",
+    "name": "黑灰网点块·多边形切面·画廊丝网画",
+    "old_name": "硬边几何切面志",
+    "open": "摸上去满手都是硬棱角，像拿美工刀照着照片生切过一遍。柔和光影被切出折面，嵌进带网点的黑白块里。",
+    "points": [
+      {
+        "title": "海面劈出斜尖角",
+        "text": "海边煤油灯那张，落日正往海里沉。黑灰海面被斜线劈出两块尖角，橘红水影也隔出明暗。方格一被斜线破开，水面就有了晃动的波光。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "奶茶杯摆出了严肃架势",
+        "text": "白康乃馨那张，直折线把花瓣和杯身削出了尖角。杯上的字和花标却原样留着。街边奶茶杯撞上冷硬网点，日用品就摆出了版画架势。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "先把圆轮廓切成多边形，再叠半调网点。半调网点靠圆点大小变化做出灰度。画胖橘猫也管用：把猫身切出折面，垫上黑灰网点。再穿插一两块橘色，软毛猫也利落了。",
+    "trick_prompt": "硬边几何拼贴，主体概括为多边形切面，舍弃柔和明暗；块面叠半调网点与复印颗粒，黑白灰为主，加1–2个强调色块。",
+    "when": "拍静物和街景的时候用：茶杯、花束、夕阳小灯，或者高楼。",
     "tagline": "把照片的主体切成黑白灰的硬边几何块面，再插进一两块强调色。",
     "look": "主体不再有连续的明暗，而是被切成边界清楚的矩形、梯形、多边形和折线块面，带直角、斜切和局部错位，像用几何秩序重新拼出有机的形。颜色以黑、白、灰高反差为主，再从照片里提一两块强调色穿插其中。块面上叠一层很淡的网点、复印颗粒或轻微套色错位，只做辅助。主体很小，周围是大片空场，配几个硬朗、克制的小字。",
     "traits": [
