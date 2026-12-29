@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 130｜Hard-edge Faceted Collage
+# XXD Panel 130｜Black-and-Grey Dots · Polygonal Facets · Gallery Screenprint
 
 **Cuts your photo's subject into hard-edged black, white and grey planes with one or two strong accent colours.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's all hard edges, as if someone had sliced up a photo with a craft knife. Soft light and shade become facets, tucked into black-and-white shapes built from halftone dots.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Sharp diagonals cut across the sea"><br><strong>Sharp diagonals cut across the sea</strong><br>In the seaside lantern scene, the sun is sinking into the sea. Diagonal cuts split the black-and-grey water into two sharp points, while the orange-red reflection breaks into light and shade. Once a diagonal cuts through the grid, the water seems to ripple with light.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The milk-tea cup looks unexpectedly stern"><br><strong>The milk-tea cup looks unexpectedly stern</strong><br>In the white carnation scene, straight cuts give the petals and cup sharp corners. The lettering and flower emblem on the cup stay intact. Put an everyday cup against cool, hard halftone, and it takes on the feel of a print.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Cut a round outline into polygons first, then layer on halftone dots. Halftone makes shades of grey by varying the size of the dots. It works for a chubby ginger cat, too: cut the cat's body into facets and fill them with black-and-grey halftone. Add one or two orange blocks, and even a fluffy cat looks crisp.
+
+Copy this line:
+
+> Hard-edge geometric collage, simplify the subject into faceted polygons, leave out soft shading; layer halftone dots and photocopy grain across the planes, mainly black, white and grey, with 1–2 accent-colour blocks.
+
+**When to use it:** Use it for still lifes and street scenes: a teacup, a bunch of flowers, a little lamp at sunset, or a tall building.
+
+**Formerly:** Hard-edge Faceted Collage<br>**Keywords:** Hard-edge facets · Rectangles, trapezoids, polygons · High-contrast black, white, grey · One or two accent colours · Photocopy halftone texture
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 130 prompt.
 
-- **What it looks like:** The subject loses its smooth shading and is cut into clearly bounded rectangles, trapezoids, polygons and folded planes, with right angles, diagonal cuts and small offsets, rebuilding organic forms with a geometric order. Colour is mainly high-contrast black, white and grey, with one or two accent blocks pulled from the photo. A light layer of halftone dots, photocopy grain or slight misregistration sits on the planes as support only. The subject is small inside a large empty field, with a few crisp, restrained words.
-- **Keywords:** Hard-edge facets · Rectangles, trapezoids, polygons · High-contrast black, white, grey · One or two accent colours · Photocopy halftone texture
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

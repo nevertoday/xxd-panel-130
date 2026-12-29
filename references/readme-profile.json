@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 130｜Hard-edge Faceted Collage: rebuilds the key subject of a photo as a hard-edge geometric collage of clearly bounded rectangles, trapezoids, polygons and folded planes with straight cuts and slight offsets instead of continuous shading, mostly in high-contrast black, white and grey with one or two strong accent colours from the photo, a secondary layer of halftone, dither, riso or photocopy grain, a tiny subject in a large empty field and small crisp editorial text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-130 or asks for hard-edge, faceted, planar geometric abstraction or riso/xerox geometric collage from a photo.",
+  "skill_description": "XXD Panel 130｜Black-and-Grey Dots · Polygonal Facets · Gallery Screenprint: rebuilds the key subject of a photo as a hard-edge geometric collage of clearly bounded rectangles, trapezoids, polygons and folded planes with straight cuts and slight offsets instead of continuous shading, mostly in high-contrast black, white and grey with one or two strong accent colours from the photo, a secondary layer of halftone, dither, riso or photocopy grain, a tiny subject in a large empty field and small crisp editorial text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-130 or asks for hard-edge, faceted, planar geometric abstraction or riso/xerox geometric collage from a photo. Formerly Hard-edge Faceted Collage.",
   "short_description": "黑灰网点块·多边形切面·画廊丝网画：把照片切成黑白灰硬边几何块面，加一两块强调色和复印网点",
   "zh-CN": {
     "name": "黑灰网点块·多边形切面·画廊丝网画",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Hard-edge Faceted Collage",
+    "name": "Black-and-Grey Dots · Polygonal Facets · Gallery Screenprint",
+    "old_name": "Hard-edge Faceted Collage",
+    "open": "It's all hard edges, as if someone had sliced up a photo with a craft knife. Soft light and shade become facets, tucked into black-and-white shapes built from halftone dots.",
+    "points": [
+      {
+        "title": "Sharp diagonals cut across the sea",
+        "text": "In the seaside lantern scene, the sun is sinking into the sea. Diagonal cuts split the black-and-grey water into two sharp points, while the orange-red reflection breaks into light and shade. Once a diagonal cuts through the grid, the water seems to ripple with light.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "The milk-tea cup looks unexpectedly stern",
+        "text": "In the white carnation scene, straight cuts give the petals and cup sharp corners. The lettering and flower emblem on the cup stay intact. Put an everyday cup against cool, hard halftone, and it takes on the feel of a print.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Cut a round outline into polygons first, then layer on halftone dots. Halftone makes shades of grey by varying the size of the dots. It works for a chubby ginger cat, too: cut the cat's body into facets and fill them with black-and-grey halftone. Add one or two orange blocks, and even a fluffy cat looks crisp.",
+    "trick_prompt": "Hard-edge geometric collage, simplify the subject into faceted polygons, leave out soft shading; layer halftone dots and photocopy grain across the planes, mainly black, white and grey, with 1–2 accent-colour blocks.",
+    "when": "Use it for still lifes and street scenes: a teacup, a bunch of flowers, a little lamp at sunset, or a tall building.",
     "tagline": "Cuts your photo's subject into hard-edged black, white and grey planes with one or two strong accent colours.",
     "look": "The subject loses its smooth shading and is cut into clearly bounded rectangles, trapezoids, polygons and folded planes, with right angles, diagonal cuts and small offsets, rebuilding organic forms with a geometric order. Colour is mainly high-contrast black, white and grey, with one or two accent blocks pulled from the photo. A light layer of halftone dots, photocopy grain or slight misregistration sits on the planes as support only. The subject is small inside a large empty field, with a few crisp, restrained words.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "ハードエッジ幾何面",
-    "tagline": "写真の主役を黒・白・グレーのハードエッジな幾何面に切り分け、強い差し色を一、二色入れます。",
+    "name": "黒灰の網点・多角形の切り面・ギャラリーのシルク版画",
+    "old_name": "ハードエッジ幾何面",
+    "open": "触ると、硬い角が手に当たりそうです。写真をカッターで切り分けたように、やわらかな光と影まで切り面に変わり、網点を重ねた黒・白・灰の面に収まっています。",
+    "points": [
+      {
+        "title": "海面を斜めに切る尖った面",
+        "text": "海辺の灯油ランプの絵では、夕日が海に沈みかけています。黒灰の海面は斜線で切り分けられ、尖った面が2つできています。橙色の水面の映り込みも、線で明暗に分けられています。格子を斜線が切り開くことで、水面に揺れる光が生まれます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "ミルクティーのカップが版画風に",
+        "text": "白いカーネーションの絵では、直線的な切り口が、花びらとカップの形に尖った角を作っています。カップの文字と花のマークもそのまま残っています。街のミルクティーのカップに硬質な網点が重なり、日用品が版画のようなきりっとした姿に変わります。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "まず丸い形を多角形の面に分け、それからハーフトーンドットを重ねます。ハーフトーンドットは、点の大きさを変えて灰色の濃淡を作ります。ぽっちゃりした茶トラ猫にも使えます。猫の体を切り面に分け、黒灰の網点を敷きます。そこに橙色の面を1〜2つ差し込めば、やわらかな毛並みの猫もきりっと見えます。",
+    "trick_prompt": "ハードエッジの幾何学的なコラージュ。モチーフを多角形の面で単純化し、なめらかな明暗は省く。面にハーフトーンドットとコピーのざらつきを重ね、黒・白・灰を中心に、強調色の面を1〜2つ加える。",
+    "when": "静物や街の風景を描くときに。ティーカップ、花束、夕日や小さなランプ、または高層ビルに使えます。",
+    "tagline": "写真の主役を黒・白・灰のハードエッジな幾何学的な面に切り分け、強い差し色を1〜2か所加えます。",
     "look": "主役はなめらかな陰影をなくし、境界のはっきりした長方形、台形、多角形、折れ線の面に切り分けられます。直角、斜めの切り口、部分的なずれを使い、有機的な形を幾何の秩序で組み直します。色は黒、白、グレーの高コントラストが中心で、写真から取った強調色の面を一、二か所差し込みます。面の上には網点、コピーの粒子、わずかな版ずれを薄く重ねますが、あくまで補助です。主役は小さく、周りは大きな空き。硬質で控えめな小さな文字を少し添えます。",
     "traits": [
-      "ハードエッジの幾何面",
+      "ハードエッジの幾何学的な面",
       "長方形・台形・多角形",
-      "黒白灰の高コントラスト",
-      "一、二色の差し色",
-      "コピー網点の質感"
+      "黒・白・灰の強いコントラスト",
+      "1〜2か所の差し色",
+      "コピーの網点の質感"
     ],
     "good": [
       "輪郭が力強く構造がはっきりした主役：ビル、椅子、横顔、立っている鳥",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "하드에지 기하 콜라주",
-    "tagline": "사진의 주인공을 검정·흰색·회색의 하드에지 기하 면으로 자르고 강한 포인트 색을 한두 개 넣습니다.",
+    "name": "흑회색 망점 블록 · 다각형 절면 · 갤러리 실크스크린",
+    "old_name": "하드에지 기하 콜라주",
+    "open": "손끝에 단단한 모서리가 만져질 것 같아요. 커터칼로 사진을 보고 그대로 잘라낸 듯하죠. 부드러운 빛과 그림자를 각진 면으로 나누고, 망점이 찍힌 흑백 블록 안에 끼워 넣었어요.",
+    "points": [
+      {
+        "title": "바다를 가르는 비스듬한 뾰족면",
+        "text": "바닷가 석유램프 그림이에요. 해가 바다로 가라앉고 있어요. 검은색과 회색으로 표현된 바다를 비스듬한 선이 가르며 뾰족한 모서리 두 곳을 만들고, 주황빛 수면 반사도 밝고 어두운 부분으로 나뉘어요. 격자에 비스듬한 선이 끼어들자 수면에 흔들리는 빛이 생겨요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "밀크티 컵이 취한 근엄한 자세",
+        "text": "흰 카네이션 그림이에요. 곧게 꺾인 선이 꽃잎과 컵 옆면을 깎아 뾰족한 면을 만들어요. 컵의 글자와 꽃 모양 표식은 원래 모습 그대로 남겼어요. 길거리 밀크티 컵에 차갑고 단단한 망점 질감이 더해지니, 생활용품도 판화처럼 당당한 자세를 잡아요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "둥근 윤곽을 다각형으로 나눈 다음 하프톤 망점을 겹쳐 보세요. 하프톤 망점은 점의 크기 차이로 회색 농담을 만들어요. 통통한 주황 고양이에도 잘 어울려요. 몸을 면으로 나누고 검은색과 회색 망점을 깔아 보세요. 주황색 면을 한두 군데 끼우면 보송한 고양이도 또렷해져요.",
+    "trick_prompt": "하드 에지의 기하학적 콜라주, 대상을 다각형 면으로 단순화하고 부드러운 명암은 생략, 면에 하프톤 망점과 복사한 듯한 입자 질감을 겹침, 흑백 회색 중심, 강조색 면 1~2개.",
+    "when": "정물이나 거리 풍경을 찍을 때 써 보세요. 찻잔, 꽃다발, 노을과 작은 등불, 높은 건물에 잘 어울려요.",
+    "tagline": "사진 속 대상을 검정·흰색·회색의 경계가 또렷한 기하학적 면으로 나누고, 강조색을 한두 군데 더해요.",
     "look": "주인공은 매끄러운 명암 대신 경계가 분명한 직사각형, 사다리꼴, 다각형, 꺾인 면으로 잘립니다. 직각, 사선 절단, 부분적인 어긋남으로 유기적인 형태를 기하학적 질서로 다시 짜 맞춥니다. 색은 검정, 흰색, 회색의 높은 대비가 중심이고, 사진에서 뽑은 강조색 면을 한두 군데 끼워 넣습니다. 면 위에는 망점, 복사기 입자, 살짝 어긋난 인쇄를 옅게 얹지만 보조 역할에 그칩니다. 주인공은 작고 주변은 넓은 빈 공간이며, 단단하고 절제된 작은 글자를 조금 곁들입니다.",
     "traits": [
-      "하드에지 기하 면",
+      "경계가 또렷한 기하학적 면",
       "직사각형·사다리꼴·다각형",
-      "흑백회 고대비",
-      "포인트 색 한두 개",
-      "복사 망점 질감"
+      "검정·흰색·회색의 강한 대비",
+      "강조색 한두 군데",
+      "복사 인쇄 느낌의 하프톤 망점 질감"
     ],
     "good": [
       "윤곽이 힘 있고 구조가 분명한 주인공: 건물, 의자, 옆얼굴, 서 있는 새",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "كولاج هندسي حاد الأوجه",
-    "tagline": "يقطّع العنصر الرئيسي في صورتك إلى مسطّحات هندسية حادة الحواف بالأسود والأبيض والرمادي مع لون بارز أو لونين.",
+    "name": "نقاط سوداء ورمادية · أوجه مضلّعة · طباعة شاشة لمعرض فني",
+    "old_name": "كولاج هندسي حاد الأوجه",
+    "open": "تبدو الحواف حادة، كأن الصورة قُطّعت بمشرط إلى مسطحات متعددة الأضلاع. تقطّع الضوء والظل الناعمان إلى أوجه هندسية، واستقرا داخل مسطحات سوداء وبيضاء منقطة.",
+    "points": [
+      {
+        "title": "زوايا حادة تشق البحر",
+        "text": "في صورة فانوس الكيروسين عند البحر، تهبط الشمس نحو الماء. تشطر الخطوط المائلة سطح البحر ذي المسطحات السوداء والرمادية إلى زاويتين حادتين، وتقسم انعكاس الشمس البرتقالي المحمر على الماء إلى مناطق فاتحة وداكنة. حين يشق خط مائل المربعات، توحي انعكاسات الماء بتموّج الضوء.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "كوب الشاي بالحليب بمظهر جاد",
+        "text": "في صورة القرنفل الأبيض، تقطع الخطوط المستقيمة ذات الانعطافات البتلات وجسم الكوب إلى أطراف حادة. بقيت الكتابة والزهرة المرسومة على الكوب كما هما. يلتقي كوب الشاي بالحليب العادي بنقاط مطبوعة قاسية، فيبدو كأنه مطبوع بالشاشة الحريرية.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "ابدأ بتقطيع محيط دائري إلى مضلعات، ثم أضف نقاط الهافتون. يتكوّن التدرج الرمادي في الهافتون من تغيّر أحجام النقاط. تنجح الطريقة أيضاً مع قط برتقالي ممتلئ: قطّع جسمه إلى أوجه هندسية، وضع تحته نقاطاً سوداء ورمادية. أضف رقعة أو رقعتين برتقاليتين، فيبدو شكل القط ذي الفرو الناعم أكثر تحديداً.",
+    "trick_prompt": "كولاج هندسي بحواف حادة، اختزال الموضوع إلى أوجه متعددة الأضلاع، حذف التدرجات الناعمة للضوء والظل؛ مسطحات متراكبة بنقاط الهافتون وحبيبات النسخ، يغلب عليها الأسود والأبيض والرمادي، مع رقعة أو رقعتين بلون تأكيدي.",
+    "when": "استخدم هذا الأسلوب في رسم الأشياء الساكنة ومشاهد الشارع: كوب شاي، باقة زهور، غروب مع مصباح صغير، أو مبانٍ شاهقة.",
+    "tagline": "يحوّل موضوع الصورة إلى مسطحات هندسية حادة الحواف بالأسود والأبيض والرمادي، ثم يضيف رقعة أو رقعتين بلون بارز.",
     "look": "يفقد العنصر تدرّج الظل والنور ويُقطَّع إلى مستطيلات وأشباه منحرف ومضلّعات ومسطّحات منكسرة واضحة الحدود، بزوايا قائمة وقطع مائلة وانزياحات صغيرة، فتُعاد صياغة الأشكال العضوية بنظام هندسي. الألوان في الغالب أسود وأبيض ورمادي بتباين عالٍ، مع كتلة أو كتلتين بلون بارز مأخوذ من الصورة. وفوق المسطّحات طبقة خفيفة من نقاط الهافتون أو حبيبات النسخ الضوئي أو انزياح طفيف في الطباعة، دورها مساند فقط. العنصر صغير وسط مساحة فارغة كبيرة، مع كلمات قليلة صلبة ومقتضبة.",
     "traits": [
-      "أوجه هندسية حادة",
-      "مستطيلات وأشباه منحرف ومضلّعات",
-      "أسود وأبيض ورمادي بتباين عالٍ",
-      "لون بارز أو لونان",
-      "ملمس هافتون النسخ الضوئي"
+      "أوجه هندسية حادة الحواف",
+      "مستطيلات وأشكال شبه منحرفة ومضلعات",
+      "تباين قوي بين الأسود والأبيض والرمادي",
+      "رقعة أو رقعتان بلون بارز",
+      "ملمس نقاط الهافتون الناتج عن التصوير والنسخ"
     ],
     "good": [
       "عناصر بخط خارجي قوي وبنية واضحة: مبنى، كرسي، وجه من الجانب، طائر واقف",
